@@ -3,13 +3,12 @@ import { Button } from "./Button";
 import Container from "./Container";
 import { Heading, Dek, Data } from "./Typography";
 
-export type CtaBandVariant = "home" | "services" | "programs" | "universitiesList" | "universityDetail" | "blog";
+export type CtaBandVariant = "services" | "programs" | "universitiesList" | "universityDetail" | "blog";
 
-const DARK_VARIANTS: CtaBandVariant[] = ["home", "universitiesList", "universityDetail"];
+const DARK_VARIANTS: CtaBandVariant[] = ["universitiesList", "universityDetail"];
 const FOREST_VARIANTS: CtaBandVariant[] = ["services", "programs"];
 
 const WRAP_CLASS: Record<CtaBandVariant, string> = {
-  home: "bg-grain bg-gradient-to-br from-brand-fill to-brand-fill-hover",
   universitiesList: "bg-grain bg-gradient-to-br from-brand-fill to-brand-fill-hover",
   universityDetail: "bg-grain bg-gradient-to-br from-brand-fill to-brand-fill-hover",
   services: "bg-grain bg-forest-fill",
@@ -22,7 +21,7 @@ export default function CtaBand({
   title,
   subtitle,
   buttonLabel,
-  buttonHref = "/contact",
+  buttonHref = "/consultation",
   steps,
 }: {
   variant: CtaBandVariant;

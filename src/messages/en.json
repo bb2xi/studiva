@@ -11,36 +11,35 @@
     "about": "About",
     "contact": "Contact",
     "cta": "Get a Free Consultation",
-    "blog": "Blog"
+    "blog": "Blog",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
   "footer": {
     "description": "At Studiva, we connect students with Germany's leading universities: from your application to your visa, scholarships to housing, we're with you at every step of your journey to study in Germany.",
-    "quickLinks": "Quick Links",
     "servicesTitle": "Our Services",
-    "contactTitle": "Contact",
     "rights": "All rights reserved.",
-    "address": "Levent, Buyukdere St. No:201, 34394 Sisli/Istanbul",
-    "phone": "+90 532 555 01 01",
+    "phone": "+49 176 31147453",
     "email": "info@studiva.com.tr",
     "companyTitle": "Company",
     "faq": "FAQ",
     "privacy": "Privacy Policy",
-    "contactLink": "Contact"
+    "contactLink": "Contact",
+    "consultation": "Free Consultation"
   },
   "home": {
     "hero": {
       "badge": "Germany-Focused Education Consultancy",
-      "title": "Your Dream of Studying at Germany's Best Universities, Backed by Studiva",
+      "title": "Let's Plan Your Path to Germany's Best Universities, Together",
       "subtitle": "From choosing a university to your application, visa and housing — our expert advisors are with you every step of the way, across Germany's Excellence Universities, TU9 institutes, Hochschulen and Dual Studium programs.",
       "ctaPrimary": "Get a Free Consultation",
       "ctaSecondary": "Explore Programs",
-      "guaranteeNote": "We offer an admission guarantee to students who complete our process in full.",
       "stats": [
         {
-          "value": "100%",
-          "label": "Admission Guarantee",
+          "value": "Free",
+          "label": "First Consultation",
           "highlight": true,
-          "kind": "number"
+          "kind": "text"
         },
         {
           "value": "9",
@@ -62,8 +61,8 @@
         "linkText": "See all FAQs",
         "items": [
           {
-            "title": "Guarantee",
-            "text": "Students who complete our recommended process in full and meet the admission requirements (language certificate, APS, academic equivalency) receive free guidance until they're admitted to at least one university."
+            "title": "Transparency",
+            "text": "Admission decisions are made by universities. We assess your profile honestly, build a realistic university list and prepare a complete application file."
           },
           {
             "title": "Cost",
@@ -582,7 +581,7 @@
         ],
         "pros": [
           "Earning a regular salary from a partner company while studying removes tuition pressure",
-          "Guaranteed practical work experience, often leading to a job offer at graduation",
+          "Hands-on work experience built into the program, often leading to a job offer at graduation",
           "Theory and practice are tightly integrated"
         ],
         "cons": [
@@ -3218,7 +3217,7 @@
     },
     "mission": {
       "title": "Our Mission",
-      "description": "To ensure every student reaches the European university best suited to their academic potential and dreams through a transparent, trustworthy process backed by an admission guarantee."
+      "description": "To ensure every student reaches the European university best suited to their academic potential and dreams through a transparent, trustworthy process."
     },
     "values": {
       "title": "Our Values",
@@ -3272,18 +3271,17 @@
   "contact": {
     "hero": {
       "title": "Get in Touch",
-      "subtitle": "Fill out the form or book directly via WhatsApp, and one of our expert advisors will get back to you shortly."
+      "subtitle": "Write to us, reach us on WhatsApp, or fill out the free consultation form, and one of our advisors will get back to you shortly."
     },
     "info": {
       "title": "Contact Information",
-      "addressLabel": "Address",
-      "address": "Levent, Buyukdere St. No:201, 34394 Sisli/Istanbul",
       "phoneLabel": "Phone",
-      "phone": "+90 532 555 01 01",
+      "phone": "+49 176 31147453",
       "emailLabel": "Email",
       "email": "info@studiva.com.tr",
       "hoursLabel": "Working Hours",
-      "hours": "Monday - Friday: 9:00 AM - 6:30 PM"
+      "hours": "Monday - Friday: 9:00 AM - 6:30 PM",
+      "whatsappLabel": "WhatsApp"
     },
     "scheduling": {
       "title": "Book a Slot Instantly",
@@ -3291,28 +3289,166 @@
       "button": "Book via WhatsApp"
     },
     "form": {
-      "title": "Free Consultation Request",
+      "title": "Write to Us",
+      "intro": "Use this form for general questions.",
       "name": "Full Name",
       "email": "Email Address",
       "phone": "Phone Number",
       "message": "Your Message",
-      "messagePlaceholder": "Tell us about your target program, university, or any questions you have.",
-      "submit": "Submit",
+      "messagePlaceholder": "Briefly describe your question.",
+      "optional": "optional",
+      "submit": "Send Message",
+      "submitting": "Sending…",
       "disclaimer": "By submitting this form, you agree that the contact details above may be processed so we can get back to you.",
-      "country": "Program Type of Interest",
-      "countryPlaceholder": "Select",
-      "countryOptions": [
-        "Bachelor's",
-        "Master's",
-        "Dual Studium",
-        "Studienkolleg / Language Prep",
-        "Not Sure Yet"
-      ],
       "consentPrefix": "I agree to my personal data being processed per our ",
       "consentLinkText": "Privacy Policy",
       "consentSuffix": ".",
-      "consentRequired": "Please check the consent box to continue.",
-      "errorNote": "Something went wrong. Please try again, or message us directly on WhatsApp."
+      "errors": {
+        "name": "Please enter your full name.",
+        "email": "Please enter a valid email address.",
+        "message": "Please write your message.",
+        "consent": "Please check the consent box to continue."
+      },
+      "errorNote": "Something went wrong. Please try again, or message us directly on WhatsApp.",
+      "successTitle": "Your message has reached us",
+      "successText": "Thank you! We'll get back to you by email shortly.",
+      "sendAnother": "Write another message"
+    },
+    "consultationCard": {
+      "title": "Looking for a free consultation?",
+      "description": "Share your goal and academic profile in 3 short steps, and an advisor will get back to you with a personal roadmap.",
+      "button": "Fill Out the Consultation Form"
+    }
+  },
+  "consultation": {
+    "hero": {
+      "eyebrow": "Free · About 3 minutes",
+      "title": "Free Consultation",
+      "subtitle": "Share your goal and academic profile, and an advisor will get back to you with a personal roadmap."
+    },
+    "aside": {
+      "agendaTitle": "What we'll cover",
+      "agenda": [
+        "Your target degree level and subject",
+        "Your academic background and language level",
+        "Application timeline, APS and the visa process",
+        "Budget, blocked account and scholarship options"
+      ],
+      "nextTitle": "What happens next?",
+      "next": [
+        "An advisor reviews your details.",
+        "We reach you through your chosen channel to schedule a 15-minute call.",
+        "After the call, we share your roadmap and the package fee in writing."
+      ],
+      "freeNote": "The consultation is free and doesn't commit you to anything.",
+      "altTitle": "Prefer not to fill out a form?",
+      "whatsapp": "Message us on WhatsApp",
+      "call": "Call"
+    },
+    "form": {
+      "title": "Consultation Form",
+      "stepOf": "Step {current} of {total}",
+      "steps": [
+        "Your Goal",
+        "Academic Profile",
+        "Contact"
+      ],
+      "next": "Continue",
+      "back": "Back",
+      "submit": "Request My Consultation",
+      "submitting": "Sending…",
+      "optional": "optional",
+      "select": "Select",
+      "fields": {
+        "level": "Which program are you interested in?",
+        "field": "Subject or field of interest",
+        "fieldPlaceholder": "e.g. Mechanical Engineering, Business, Computer Science",
+        "intake": "When would you like to start?",
+        "education": "Your current education status",
+        "gpa": "Your grade average",
+        "gpaPlaceholder": "e.g. 85/100 or 3.20/4.00",
+        "german": "Your German level",
+        "english": "Your English level",
+        "funding": "Your funding situation",
+        "name": "Full Name",
+        "email": "Email",
+        "phone": "Phone",
+        "phonePlaceholder": "+90 5xx xxx xx xx",
+        "contactMethod": "How should we reach you?",
+        "contactTime": "Best time to reach you",
+        "notes": "Anything else",
+        "notesPlaceholder": "Universities you're considering, questions, or anything you'd like us to know."
+      },
+      "options": {
+        "level": {
+          "bachelor": "Bachelor's",
+          "master": "Master's",
+          "dual": "Dual Studium",
+          "prep": "Studienkolleg / Language Prep",
+          "unsure": "Not sure yet"
+        },
+        "intake": {
+          "summer": "Summer semester {year} (April)",
+          "winter": "Winter semester {year}/{nextShort} (October)",
+          "undecided": "Not decided yet"
+        },
+        "education": {
+          "highschool": "High school student",
+          "highschoolFinal": "In my final year of high school",
+          "highschoolGrad": "High school graduate",
+          "university": "University student",
+          "universityGrad": "University graduate",
+          "masterGrad": "Master's graduate"
+        },
+        "german": {
+          "none": "None",
+          "basic": "Beginner (A1–A2)",
+          "intermediate": "Intermediate (B1–B2)",
+          "advanced": "Advanced (C1 and above)",
+          "certified": "Certified (TestDaF, DSH, Goethe…)"
+        },
+        "english": {
+          "basic": "Beginner",
+          "intermediate": "Intermediate (B1–B2)",
+          "advanced": "Advanced (C1 and above)",
+          "certified": "Certified (IELTS, TOEFL…)"
+        },
+        "funding": {
+          "family": "I can cover the blocked account and living costs",
+          "partial": "Partly — I'm looking into scholarships and jobs",
+          "unsure": "I don't know yet"
+        },
+        "contactMethod": {
+          "whatsapp": "WhatsApp",
+          "phone": "Phone",
+          "email": "Email"
+        },
+        "contactTime": {
+          "morning": "Weekdays 9:00–12:00",
+          "afternoon": "Weekdays 12:00–18:30",
+          "any": "Any time"
+        }
+      },
+      "errors": {
+        "level": "Please choose a program type.",
+        "intake": "Please choose a semester.",
+        "education": "Please choose your education status.",
+        "german": "Please choose your German level.",
+        "english": "Please choose your English level.",
+        "name": "Please enter your full name.",
+        "email": "Please enter a valid email address.",
+        "phone": "Please enter a valid phone number so we can reach you.",
+        "consent": "Please check the consent box to continue."
+      },
+      "consentPrefix": "I agree to my personal data being processed per our ",
+      "consentLinkText": "Privacy Policy",
+      "consentSuffix": " so you can get back to me.",
+      "errorNote": "Your request couldn't be sent. Please try again, or message us directly on WhatsApp.",
+      "success": {
+        "title": "Thank you, your request has reached us",
+        "text": "An advisor will review your details and contact you through the channel you chose.",
+        "whatsapp": "Don't want to wait? Message us on WhatsApp"
+      }
     }
   },
   "blog": {
@@ -3348,7 +3484,7 @@
           "The most common provider of this model is DHBW (Duale Hochschule Baden-Württemberg); students first sign a contract with a company, then enroll at the university under that company's sponsorship. Several other universities and Hochschulen offer similar dual programs in engineering, business and IT.",
           "The biggest advantage of Dual Studium is a regular salary throughout your studies and real work experience before graduation — tuition fees are usually waived entirely. The rate of being hired by the same company after graduation is quite high.",
           "The trade-off is a demanding, tightly scheduled program, and you typically need to secure a company placement before enrolling — which can make the application process longer and more competitive than a standard university application.",
-          "If you want to study while earning an income, with a head start toward a guaranteed job after graduation, Dual Studium is well worth considering. At Studiva, we also help match you with a company and program that fit your profile."
+          "If you want to study while earning an income and get a strong head start on your career after graduation, Dual Studium is well worth considering. At Studiva, we also help match you with a company and program that fit your profile."
         ]
       },
       {
@@ -3432,8 +3568,8 @@
     "subtitle": "The questions we hear most during the application process, answered plainly.",
     "items": [
       {
-        "question": "What exactly does the \"100% Admission Guarantee\" mean?",
-        "answer": "Students who complete our recommended process in full — from profile assessment through university selection, application tracking, and visa support — and who meet the actual admission requirements (language certificate, APS, academic equivalency, etc.) receive continued free guidance until they're admitted to at least one university. The guarantee is conditional on completing the process together, in full."
+        "question": "What do we talk about in the free consultation?",
+        "answer": "Once you fill out the consultation form, one of our advisors contacts you through the channel you chose to schedule a free call of about 15 minutes. We go over your target degree level, academic background, language level, budget and timeline, then share a roadmap that fits you and the package fee in writing. The call doesn't commit you to anything."
       },
       {
         "question": "What does your consultancy actually cost?",
@@ -3472,7 +3608,7 @@
     "sections": [
       {
         "heading": "What Data We Collect",
-        "body": "When you fill out our contact form, we collect your name, email address, phone number, and the content of your message; when you message us on WhatsApp, we collect the contact and message content you share."
+        "body": "When you fill out our consultation or contact forms, we collect the details you share, such as your name, email address, phone number, education and language level; when you message us on WhatsApp, we collect the contact and message content you share."
       },
       {
         "heading": "How We Use Your Data",

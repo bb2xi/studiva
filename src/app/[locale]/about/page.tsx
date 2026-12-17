@@ -92,7 +92,7 @@ export default async function AboutPage({
           <div className="mx-auto mt-14 grid max-w-3xl grid-cols-1 gap-x-10 gap-y-8 sm:grid-cols-2">
             {values.map((value, index) => (
               <Reveal key={value.title} delay={index * 70}>
-                <Data as="span" className="font-display text-xl italic text-accent">
+                <Data as="span" className="font-display text-xl italic text-accent-dark">
                   {String(index + 1).padStart(2, "0")}
                 </Data>
                 <Heading as="h3" size="sm" className="mt-2">

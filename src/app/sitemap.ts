@@ -22,6 +22,7 @@ const STATIC_PATHS = [
   "/blog",
   "/about",
   "/contact",
+  "/consultation",
   "/faq",
   "/privacy",
 ];

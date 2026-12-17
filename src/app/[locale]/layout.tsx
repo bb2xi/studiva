@@ -80,6 +80,7 @@ export default async function LocaleLayout({
   const clientMessages = {
     nav: messages.nav,
     contact: { form: messages.contact.form },
+    consultation: { form: messages.consultation.form },
     discovery: Object.fromEntries(Object.entries(messages.discovery).filter(([key]) => !serverOnly.has(key))),
   };
 
@@ -92,11 +93,6 @@ export default async function LocaleLayout({
     logo: "https://studivadanismanlik.com/logo-full.png",
     email: footer("email"),
     telephone: footer("phone"),
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: footer("address"),
-      addressCountry: "TR",
-    },
   };
 
   return (

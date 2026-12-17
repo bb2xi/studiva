@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
-import { MapPin, Phone, Mail } from "lucide-react";
+import { Phone, Mail } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import { WHATSAPP_NUMBER } from "@/lib/constants";
 
 export default function Footer() {
   const t = useTranslations("footer");
@@ -12,6 +13,7 @@ export default function Footer() {
   const serviceItems = services.raw("items") as { title: string }[];
 
   const legalLinks = [
+    { href: "/consultation", label: t("consultation") },
     { href: "/faq", label: t("faq") },
     { href: "/privacy", label: t("privacy") },
     { href: "/contact", label: t("contactLink") },
@@ -27,13 +29,15 @@ export default function Footer() {
     { href: "/scholarships", label: tools("scholarships") },
   ];
 
+  const linkClass = "opacity-80 transition-colors duration-200 hover:text-accent hover:opacity-100";
+
   return (
     // Always-dark footer regardless of site theme (matching the editorial
     // "ink paper" family from dark mode), so it reads as a fixed colophon
     // band rather than flipping light when the page itself is in dark mode.
     <footer className="border-t border-black/20 bg-[#1a160f] text-[#f3ede1]">
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 py-14 sm:px-6 md:grid-cols-5 lg:px-8">
-        <div className="md:col-span-2">
+      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 py-14 sm:grid-cols-3 sm:px-6 md:grid-cols-5 lg:px-8">
+        <div className="sm:col-span-3 md:col-span-2">
           <div className="flex items-center gap-2">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/logo-icon.png" alt="" className="h-9 w-9" />
@@ -42,23 +46,29 @@ export default function Footer() {
           <p className="mt-4 max-w-sm font-sans text-sm leading-relaxed opacity-70">{t("description")}</p>
         </div>
 
+        {/* h2, not h3: the footer follows each page's own outline, and an h3
+            here skipped a level on pages whose content ends at the h1. */}
         <div>
-          <h3 className="font-sans text-xs font-semibold uppercase tracking-wide opacity-60">
+          <h2 className="font-sans text-xs font-semibold uppercase tracking-wide opacity-60">
             {t("servicesTitle")}
-          </h3>
-          <ul className="mt-4 space-y-2 text-sm opacity-80">
+          </h2>
+          <ul className="mt-4 space-y-2 text-sm">
             {serviceItems.slice(0, 5).map((item) => (
-              <li key={item.title}>{item.title}</li>
+              <li key={item.title}>
+                <Link href="/services" className={linkClass}>
+                  {item.title}
+                </Link>
+              </li>
             ))}
           </ul>
         </div>
 
         <div>
-          <h3 className="font-sans text-xs font-semibold uppercase tracking-wide opacity-60">{tools("label")}</h3>
+          <h2 className="font-sans text-xs font-semibold uppercase tracking-wide opacity-60">{tools("label")}</h2>
           <ul className="mt-4 space-y-2 text-sm">
             {toolLinks.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="opacity-80 transition-colors duration-200 hover:text-accent hover:opacity-100">
+                <Link href={link.href} className={linkClass}>
                   {link.label}
                 </Link>
               </li>
@@ -67,13 +77,13 @@ export default function Footer() {
         </div>
 
         <div>
-          <h3 className="font-sans text-xs font-semibold uppercase tracking-wide opacity-60">
+          <h2 className="font-sans text-xs font-semibold uppercase tracking-wide opacity-60">
             {t("companyTitle")}
-          </h3>
+          </h2>
           <ul className="mt-4 space-y-2 text-sm">
             {legalLinks.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="opacity-80 transition-colors duration-200 hover:text-accent hover:opacity-100">
+                <Link href={link.href} className={linkClass}>
                   {link.label}
                 </Link>
               </li>
@@ -83,20 +93,17 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-sm opacity-70 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-          <p>
+        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-6 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+          <p className="opacity-70">
             &copy; {year} Studiva. {t("rights")}
           </p>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
-            <span className="flex items-center gap-2">
-              <MapPin size={14} /> {t("address")}
-            </span>
-            <span className="flex items-center gap-2">
-              <Phone size={14} /> {t("phone")}
-            </span>
-            <span className="flex items-center gap-2">
-              <Mail size={14} /> {t("email")}
-            </span>
+            <a href={`tel:+${WHATSAPP_NUMBER}`} className={`flex items-center gap-2 ${linkClass}`}>
+              <Phone size={14} aria-hidden /> {t("phone")}
+            </a>
+            <a href={`mailto:${t("email")}`} className={`flex items-center gap-2 ${linkClass}`}>
+              <Mail size={14} aria-hidden /> {t("email")}
+            </a>
           </div>
         </div>
       </div>

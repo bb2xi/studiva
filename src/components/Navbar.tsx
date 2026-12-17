@@ -37,6 +37,8 @@ export default function Navbar() {
   const firstMobileLinkRef = useRef<HTMLAnchorElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
+
   const links = [
     { href: "/", label: t("home") },
     { href: "/services", label: t("services") },
@@ -74,11 +76,12 @@ export default function Navbar() {
 
         <div className="hidden items-center gap-6 lg:flex">
           {links.map((link) => {
-            const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
+            const active = isActive(link.href);
             return (
               <Link
                 key={link.href}
                 href={link.href}
+                aria-current={active ? "page" : undefined}
                 className={`group relative rounded-sm py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 focus-visible:ring-offset-2 ${
                   active ? "text-forest" : "text-foreground-secondary hover:text-forest"
                 }`}
@@ -100,7 +103,7 @@ export default function Navbar() {
         <div className="hidden items-center gap-3 lg:flex">
           <ShortlistLink label={shortlistLabel} />
           <LanguageSwitcher />
-          <Button href="/contact" variant="primary">
+          <Button href="/consultation" variant="primary">
             {t("cta")}
           </Button>
         </div>
@@ -112,7 +115,7 @@ export default function Navbar() {
           type="button"
           className="flex items-center justify-center rounded-sm p-2.5 text-foreground-secondary transition-colors hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 lg:hidden"
           onClick={() => setOpen((v) => !v)}
-          aria-label={open ? "Menüyü kapat" : "Menüyü aç"}
+          aria-label={open ? t("closeMenu") : t("openMenu")}
           aria-expanded={open}
           aria-controls="mobile-menu"
         >
@@ -130,7 +133,10 @@ export default function Navbar() {
                 href={link.href}
                 ref={i === 0 ? firstMobileLinkRef : undefined}
                 onClick={() => setOpen(false)}
-                className="rounded-sm px-3 py-2.5 font-sans text-sm font-medium text-foreground-secondary transition-colors hover:bg-background-secondary hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50"
+                aria-current={isActive(link.href) ? "page" : undefined}
+                className={`rounded-sm border-l-2 px-3 py-2.5 font-sans text-sm font-medium transition-colors hover:bg-background-secondary hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/50 ${
+                  isActive(link.href) ? "border-accent bg-background-secondary text-forest" : "border-transparent text-foreground-secondary"
+                }`}
               >
                 {link.label}
               </Link>
@@ -138,7 +144,7 @@ export default function Navbar() {
           </div>
           <div className="mt-4 flex items-center justify-between gap-4">
             <LanguageSwitcher />
-            <Button href="/contact" variant="primary" onClick={() => setOpen(false)}>
+            <Button href="/consultation" variant="primary" onClick={() => setOpen(false)}>
               {t("cta")}
             </Button>
           </div>

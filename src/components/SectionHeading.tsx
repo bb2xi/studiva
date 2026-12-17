@@ -13,7 +13,7 @@ export default function SectionHeading({
 }) {
   return (
     <div className={`max-w-2xl ${center ? "mx-auto text-center" : ""}`}>
-      {eyebrow && <Label className="text-brand opacity-100">{eyebrow}</Label>}
+      {eyebrow && <Label className="text-brand-dark opacity-100">{eyebrow}</Label>}
       <Heading size="lg" className="mt-2">
         {title}
       </Heading>

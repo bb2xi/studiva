@@ -51,7 +51,7 @@ export default async function ServicesPage({
                     {String(index + 1).padStart(2, "0")}
                   </Data>
                   <div>
-                    <Heading as="h3" size="sm">
+                    <Heading as="h2" size="sm">
                       {service.title}
                     </Heading>
                     <p className="mt-2 font-sans text-sm leading-relaxed text-foreground-secondary sm:text-base">

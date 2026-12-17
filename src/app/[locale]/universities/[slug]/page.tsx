@@ -206,7 +206,7 @@ export default async function UniversityDetailPage({ params }: { params: Promise
                     href={facts.internationalUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-sm border border-brand px-4 py-2 text-sm font-semibold text-brand hover:bg-brand-light"
+                    className="inline-flex items-center gap-1.5 rounded-sm border border-brand px-4 py-2 text-sm font-semibold text-brand-dark hover:bg-brand-light"
                   >
                     {d("common.internationalPage")}
                     <ExternalLink size={14} />

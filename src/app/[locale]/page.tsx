@@ -1,11 +1,11 @@
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
-import { ArrowRight, ArrowUpRight, MapPin, GraduationCap, CalendarDays, FileCheck, Wallet } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MapPin, GraduationCap, CalendarDays, FileCheck, Wallet, ShieldCheck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import Container from "@/components/Container";
 import SectionHeading from "@/components/SectionHeading";
 import HeroBackground from "@/components/HeroBackground";
-import CtaBand from "@/components/CtaBand";
+import ConsultationForm from "@/components/ConsultationForm";
 import Reveal from "@/components/Reveal";
 import { Heading, Dek, Label, Data } from "@/components/Typography";
 import { Button } from "@/components/Button";
@@ -13,6 +13,7 @@ import { Tag } from "@/components/Tag";
 import { MentorCardComingSoon } from "@/components/MentorCard";
 import { universityMedia, universityLogos } from "@/lib/universityMedia";
 import { heroPhotos } from "@/lib/heroPhotos";
+import { whatsappHref } from "@/lib/constants";
 import { getUniversitySummaries } from "@/lib/universities";
 import { pageMetadata } from "@/lib/seo";
 import type { UniversitySummary } from "@/lib/discovery/types";
@@ -54,12 +55,15 @@ export default async function HomePage({
   const aboutT = await getTranslations({ locale, namespace: "about" });
   const faqT = await getTranslations({ locale, namespace: "faq" });
   const blogT = await getTranslations({ locale, namespace: "blog" });
+  const consultationT = await getTranslations({ locale, namespace: "consultation" });
+  const commonT = await getTranslations({ locale, namespace: "common" });
 
   const stats = home.raw("hero.stats") as Stat[];
   const trustItems = home.raw("hero.trust.items") as TrustItem[];
   const services = home.raw("services.items") as ServiceItem[];
   const steps = home.raw("process.steps") as ProcessStep[];
   const facts = home.raw("process.facts") as ProcessFact[];
+  const ctaSteps = home.raw("cta.steps") as string[];
   const guideSlugs = home.raw("whyUs.guideSlugs") as string[];
   const faqIndices = home.raw("faqTeaser.indices") as number[];
   const programItems = programsT.raw("items") as ProgramItem[];
@@ -105,8 +109,8 @@ export default async function HomePage({
               {home("hero.title")}
             </Heading>
             <Dek className="mt-6 max-w-xl">{home("hero.subtitle")}</Dek>
-            <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row">
-              <Button href="/contact">
+            <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+              <Button href="/consultation">
                 {home("hero.ctaPrimary")}
                 <ArrowRight size={16} />
               </Button>
@@ -131,9 +135,9 @@ export default async function HomePage({
             ))}
           </div>
 
-          {/* Condenses the 3 highest-friction pre-click questions (guarantee
-              conditions, real cost, geographic scope) straight from the FAQ,
-              so a hesitant visitor never has to leave the hero to find them. */}
+          {/* Condenses the 3 highest-friction pre-click questions (what we can
+              honestly promise, real cost, geographic scope) straight from the
+              FAQ, so a hesitant visitor never has to leave the hero to find them. */}
           <div className="mx-auto mt-10 grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-3">
             {trustItems.map((item) => (
               <div key={item.title} className="text-center sm:text-left">
@@ -153,26 +157,33 @@ export default async function HomePage({
         </Container>
       </section>
 
-      {/* Campus showcase — leads with the real differentiator, directly under the hero */}
+      {/* Campus showcase — leads with the real differentiator, directly under
+          the hero. A swipeable strip on phones (a 2-column grid of squares was
+          two full screens of scrolling), a grid from sm up. */}
       {showcasePhotos.length > 0 && (
         <section className="relative overflow-hidden bg-[#15130f] py-4">
-          <div className="grid grid-cols-2 gap-1 sm:grid-cols-3 lg:grid-cols-6">
+          <ul className="flex snap-x snap-mandatory gap-1 overflow-x-auto [scrollbar-width:none] sm:grid sm:grid-cols-3 sm:overflow-visible lg:grid-cols-6">
             {showcasePhotos.map((photo) => (
-              <div key={photo.slug} className="group relative aspect-square overflow-hidden">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={photo.image!.url}
-                  alt={photo.name}
-                  loading="lazy"
-                  className="h-full w-full scale-105 object-cover transition-transform duration-500 ease-out group-hover:scale-100"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#15130f]/85 via-[#15130f]/10 to-transparent" />
-                <span className="absolute bottom-2 left-2 right-2 truncate font-sans text-xs font-medium text-white/90">
-                  {photo.name}
-                </span>
-              </div>
+              <li key={photo.slug} className="w-[42%] shrink-0 snap-start sm:w-auto">
+                <Link
+                  href={`/universities/${photo.slug}`}
+                  className="group relative block aspect-square overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent"
+                >
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={photo.image!.url}
+                    alt=""
+                    loading="lazy"
+                    className="h-full w-full scale-105 object-cover transition-transform duration-500 ease-out group-hover:scale-100"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#15130f]/85 via-[#15130f]/10 to-transparent" />
+                  <span className="absolute bottom-2 left-2 right-2 truncate font-sans text-xs font-medium text-white/90">
+                    {photo.name}
+                  </span>
+                </Link>
+              </li>
             ))}
-          </div>
+          </ul>
         </section>
       )}
 
@@ -271,8 +282,8 @@ export default async function HomePage({
                 className="group mt-3 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wide text-forest transition-colors hover:text-brand"
               >
                 {locale === "tr"
-                  ? "82 gerçek üniversiteden biri — aranabilir haritayı keşfedin"
-                  : "One of 82 real universities — explore the searchable map"}
+                  ? `${allUniversityItems.length} gerçek üniversiteden biri — aranabilir haritayı keşfedin`
+                  : `One of ${allUniversityItems.length} real universities — explore the searchable map`}
                 <ArrowUpRight size={13} className="transition-transform duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
             </Reveal>
@@ -457,8 +468,7 @@ export default async function HomePage({
         </Container>
       </section>
 
-      {/* FAQ teaser — the last objections resolved right before the final ask,
-          curated to avoid repeating the hero's guarantee/cost/scope strip. */}
+      {/* FAQ teaser — the last objections resolved right before the final ask. */}
       {featuredFaqItems.length > 0 && (
         <section className="border-t border-border bg-background-secondary py-20 sm:py-24">
           <Container>
@@ -495,13 +505,39 @@ export default async function HomePage({
         </section>
       )}
 
-      <CtaBand
-        variant="home"
-        title={home("cta.title")}
-        subtitle={home("cta.subtitle")}
-        buttonLabel={home("cta.button")}
-        steps={home.raw("cta.steps") as string[]}
-      />
+      {/* The final ask is the pre-consultation form itself, not another link to it. */}
+      <section id="consultation" className="bg-grain scroll-mt-16 bg-gradient-to-br from-brand-fill to-brand-fill-hover text-white">
+        <Container className="grid grid-cols-1 gap-10 py-20 sm:py-24 lg:grid-cols-5">
+          <div className="lg:col-span-2 lg:pt-6">
+            <Label className="opacity-100">{consultationT("hero.eyebrow")}</Label>
+            <Heading size="lg" className="mt-3">
+              {home("cta.title")}
+            </Heading>
+            <Dek className="mt-4">{home("cta.subtitle")}</Dek>
+            <ol className="mt-8 space-y-4">
+              {ctaSteps.map((step, i) => (
+                <li key={step} className="flex items-center gap-3 font-sans text-sm text-white/90">
+                  <Data
+                    as="span"
+                    kind="number"
+                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/40 text-sm font-semibold text-white"
+                  >
+                    {i + 1}
+                  </Data>
+                  {step}
+                </li>
+              ))}
+            </ol>
+            <p className="mt-8 flex items-start gap-2 font-sans text-sm text-white/80">
+              <ShieldCheck size={16} className="mt-0.5 shrink-0" aria-hidden />
+              {consultationT("aside.freeNote")}
+            </p>
+          </div>
+          <div className="text-foreground lg:col-span-3">
+            <ConsultationForm whatsappHref={whatsappHref(commonT("whatsappMessage"))} />
+          </div>
+        </Container>
+      </section>
     </>
   );
 }

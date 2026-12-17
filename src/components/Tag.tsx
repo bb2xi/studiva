@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 export type TagVariant = "institutional" | "forest" | "brass" | "clay" | "neutral";
 
 const VARIANT_CLASS: Record<TagVariant, string> = {
-  institutional: "border-brand/35 text-brand",
+  institutional: "border-brand/35 text-brand-dark",
   forest: "border-forest/35 text-forest",
   brass: "border-accent/35 text-accent-dark",
   clay: "border-clay/35 text-clay-dark",

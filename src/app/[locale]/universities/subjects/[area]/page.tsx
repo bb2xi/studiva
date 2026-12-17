@@ -87,7 +87,7 @@ export default async function SubjectPage({ params }: { params: Promise<{ locale
           <a href={hskSearchUrl({ fields })} target="_blank" rel="noopener noreferrer" className={`${buttonClass} bg-brand-fill text-white hover:bg-brand-fill-hover`}>
             {t("allOnCompass", { total })} <ExternalLink size={14} aria-hidden />
           </a>
-          <Link href={`/universities?subject=${area}`} className={`${buttonClass} border border-brand text-brand hover:bg-brand-light`}>
+          <Link href={`/universities?subject=${area}`} className={`${buttonClass} border border-brand text-brand-dark hover:bg-brand-light`}>
             {t("filterDirectory")}
           </Link>
         </div>

@@ -1,13 +1,12 @@
 "use client";
 
 import { MessageCircle } from "lucide-react";
-import { WHATSAPP_NUMBER } from "@/lib/constants";
+import { whatsappHref } from "@/lib/constants";
 
 export default function WhatsAppButton({ message, label }: { message: string; label: string }) {
-  const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
   return (
     <a
-      href={href}
+      href={whatsappHref(message)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}

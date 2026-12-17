@@ -11,36 +11,35 @@
     "about": "Hakkımızda",
     "contact": "İletişim",
     "cta": "Ücretsiz Ön Görüşme Al",
-    "blog": "Blog"
+    "blog": "Blog",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat"
   },
   "footer": {
     "description": "Studiva olarak öğrencileri Almanya'nın önde gelen üniversiteleriyle buluşturuyoruz: başvuru sürecinden vizeye, burstan konaklamaya kadar Almanya'da eğitim yolculuğunuzun her adımında yanınızdayız.",
-    "quickLinks": "Hızlı Bağlantılar",
     "servicesTitle": "Hizmetlerimiz",
-    "contactTitle": "İletişim",
     "rights": "Tüm hakları saklıdır.",
-    "address": "Levent, Büyükdere Cd. No:201, 34394 Şişli/İstanbul",
-    "phone": "+90 532 555 01 01",
+    "phone": "+49 176 31147453",
     "email": "info@studiva.com.tr",
     "companyTitle": "Kurumsal",
     "faq": "Sık Sorulan Sorular",
     "privacy": "Gizlilik Politikası",
-    "contactLink": "İletişim"
+    "contactLink": "İletişim",
+    "consultation": "Ücretsiz Ön Görüşme"
   },
   "home": {
     "hero": {
       "badge": "Almanya'ya Özel Eğitim Danışmanlığı",
-      "title": "Almanya'nın En İyi Üniversitelerinde Okuma Hayaliniz Studiva Güvencesiyle Gerçek Olsun",
+      "title": "Almanya'nın En İyi Üniversitelerinde Okuma Hayalinizi Birlikte Planlayalım",
       "subtitle": "Üniversite seçiminden başvuruya, vizeden konaklamaya kadar Exzellenzuniversität'lerden TU9 teknik üniversitelerine, Hochschule'lerden Dual Studium programlarına Almanya'nın tamamında uzman danışmanlarımızla yanınızdayız.",
       "ctaPrimary": "Ücretsiz Ön Görüşme Al",
       "ctaSecondary": "Programları İncele",
-      "guaranteeNote": "Sürecimizi eksiksiz tamamlayan öğrencilerimize kabul garantisi veriyoruz.",
       "stats": [
         {
-          "value": "%100",
-          "label": "Kabul Garantisi",
+          "value": "Ücretsiz",
+          "label": "İlk Ön Görüşme",
           "highlight": true,
-          "kind": "number"
+          "kind": "text"
         },
         {
           "value": "9",
@@ -62,8 +61,8 @@
         "linkText": "Tüm soruları gör",
         "items": [
           {
-            "title": "Garanti",
-            "text": "Önerdiğimiz süreci eksiksiz tamamlayan ve başvuru koşullarını (dil belgesi, APS, akademik denklik) karşılayan öğrencilerimize, en az bir kabul alana kadar ücretsiz danışmanlık devam eder."
+            "title": "Şeffaflık",
+            "text": "Kabul kararını üniversiteler verir. Biz profilinizi dürüstçe değerlendirir, gerçekçi bir üniversite listesi çıkarır ve başvuru dosyanızı eksiksiz hazırlarız."
           },
           {
             "title": "Ücret",
@@ -582,7 +581,7 @@
         ],
         "pros": [
           "Okurken partner şirketten düzenli maaş almak, öğrenim harcı baskısını ortadan kaldırıyor",
-          "Garantili uygulamalı iş deneyimi ve çoğu zaman mezuniyette iş teklifi",
+          "Programın parçası olan uygulamalı iş deneyimi ve çoğu zaman mezuniyette iş teklifi",
           "Teori ve uygulamanın sıkı bir şekilde iç içe geçmesi"
         ],
         "cons": [
@@ -3218,7 +3217,7 @@
     },
     "mission": {
       "title": "Misyonumuz",
-      "description": "Her öğrencinin akademik potansiyeline ve hayallerine en uygun Avrupa üniversitesine şeffaf, güvenilir ve kabul garantili bir süreçle ulaşmasını sağlamak."
+      "description": "Her öğrencinin akademik potansiyeline ve hayallerine en uygun Avrupa üniversitesine şeffaf ve güvenilir bir süreçle ulaşmasını sağlamak."
     },
     "values": {
       "title": "Değerlerimiz",
@@ -3272,18 +3271,17 @@
   "contact": {
     "hero": {
       "title": "Bizimle İletişime Geçin",
-      "subtitle": "Sorularınız için formu doldurun ya da doğrudan WhatsApp üzerinden randevu alın, uzman danışmanlarımız en kısa sürede size dönüş yapsın."
+      "subtitle": "Sorularınız için bize yazın, WhatsApp'tan ulaşın ya da ücretsiz ön görüşme formunu doldurun; danışmanlarımız en kısa sürede size dönüş yapsın."
     },
     "info": {
       "title": "İletişim Bilgileri",
-      "addressLabel": "Adres",
-      "address": "Levent, Büyükdere Cd. No:201, 34394 Şişli/İstanbul",
       "phoneLabel": "Telefon",
-      "phone": "+90 532 555 01 01",
+      "phone": "+49 176 31147453",
       "emailLabel": "E-posta",
       "email": "info@studiva.com.tr",
       "hoursLabel": "Çalışma Saatleri",
-      "hours": "Pazartesi - Cuma: 09:00 - 18:30"
+      "hours": "Pazartesi - Cuma: 09:00 - 18:30",
+      "whatsappLabel": "WhatsApp"
     },
     "scheduling": {
       "title": "Hemen Randevu Alın",
@@ -3291,28 +3289,166 @@
       "button": "WhatsApp'tan Randevu Al"
     },
     "form": {
-      "title": "Ücretsiz Ön Görüşme Formu",
+      "title": "Bize Yazın",
+      "intro": "Genel sorularınız için bu formu kullanabilirsiniz.",
       "name": "Ad Soyad",
       "email": "E-posta Adresi",
       "phone": "Telefon Numarası",
       "message": "Mesajınız",
-      "messagePlaceholder": "Hedeflediğiniz bölüm, üniversite ya da sorularınızı yazabilirsiniz.",
-      "submit": "Gönder",
+      "messagePlaceholder": "Sorunuzu kısaca yazın.",
+      "optional": "isteğe bağlı",
+      "submit": "Mesajı Gönder",
+      "submitting": "Gönderiliyor…",
       "disclaimer": "Formu göndererek yukarıdaki iletişim bilgilerinizin, size dönüş yapmamız amacıyla işlenmesini kabul etmiş olursunuz.",
-      "country": "İlgilendiğiniz Program Türü",
-      "countryPlaceholder": "Seçiniz",
-      "countryOptions": [
-        "Bachelor",
-        "Master",
-        "Dual Studium",
-        "Studienkolleg / Dil Hazırlık",
-        "Henüz Emin Değilim"
-      ],
       "consentPrefix": "Kişisel verilerimin ",
       "consentLinkText": "Gizlilik Politikası",
       "consentSuffix": " kapsamında işlenmesini kabul ediyorum.",
-      "consentRequired": "Devam etmek için onay kutusunu işaretleyin.",
-      "errorNote": "Bir şeyler ters gitti. Lütfen tekrar deneyin ya da doğrudan WhatsApp üzerinden yazın."
+      "errors": {
+        "name": "Lütfen adınızı ve soyadınızı yazın.",
+        "email": "Geçerli bir e-posta adresi girin.",
+        "message": "Lütfen mesajınızı yazın.",
+        "consent": "Devam etmek için onay kutusunu işaretleyin."
+      },
+      "errorNote": "Bir şeyler ters gitti. Lütfen tekrar deneyin ya da doğrudan WhatsApp üzerinden yazın.",
+      "successTitle": "Mesajınız bize ulaştı",
+      "successText": "Teşekkürler! En kısa sürede size e-posta ile dönüş yapacağız.",
+      "sendAnother": "Yeni mesaj yaz"
+    },
+    "consultationCard": {
+      "title": "Ücretsiz ön görüşme mi istiyorsunuz?",
+      "description": "Hedefinizi ve akademik profilinizi 3 kısa adımda paylaşın; danışmanımız size özel bir yol haritasıyla dönüş yapsın.",
+      "button": "Ön Görüşme Formunu Doldur"
+    }
+  },
+  "consultation": {
+    "hero": {
+      "eyebrow": "Ücretsiz · Yaklaşık 3 dakika",
+      "title": "Ücretsiz Ön Görüşme",
+      "subtitle": "Hedefinizi ve akademik profilinizi paylaşın; danışmanımız size özel bir yol haritasıyla dönüş yapsın."
+    },
+    "aside": {
+      "agendaTitle": "Görüşmede neler konuşacağız?",
+      "agenda": [
+        "Hedeflediğiniz program seviyesi ve bölüm",
+        "Akademik geçmişiniz ve dil seviyeniz",
+        "Başvuru takvimi, APS ve vize süreci",
+        "Bütçe, bloke hesap ve burs seçenekleri"
+      ],
+      "nextTitle": "Formdan sonra ne olacak?",
+      "next": [
+        "Danışmanımız bilgilerinizi inceler.",
+        "Seçtiğiniz kanaldan size ulaşıp 15 dakikalık görüşmeyi planlarız.",
+        "Görüşmenin ardından yol haritanızı ve paket ücretini yazılı olarak paylaşırız."
+      ],
+      "freeNote": "Ön görüşme ücretsizdir ve sizi hiçbir şekilde bağlamaz.",
+      "altTitle": "Form doldurmak istemiyor musunuz?",
+      "whatsapp": "WhatsApp'tan yazın",
+      "call": "Arayın"
+    },
+    "form": {
+      "title": "Ön Görüşme Formu",
+      "stepOf": "Adım {current} / {total}",
+      "steps": [
+        "Hedefiniz",
+        "Akademik Profil",
+        "İletişim"
+      ],
+      "next": "Devam",
+      "back": "Geri",
+      "submit": "Ön Görüşme Talebini Gönder",
+      "submitting": "Gönderiliyor…",
+      "optional": "isteğe bağlı",
+      "select": "Seçiniz",
+      "fields": {
+        "level": "Hangi programla ilgileniyorsunuz?",
+        "field": "İlgilendiğiniz bölüm veya alan",
+        "fieldPlaceholder": "ör. Makine Mühendisliği, İşletme, Bilgisayar Bilimi",
+        "intake": "Ne zaman başlamayı hedefliyorsunuz?",
+        "education": "Şu anki eğitim durumunuz",
+        "gpa": "Not ortalamanız",
+        "gpaPlaceholder": "ör. 85/100 veya 3.20/4.00",
+        "german": "Almanca seviyeniz",
+        "english": "İngilizce seviyeniz",
+        "funding": "Finansman durumunuz",
+        "name": "Ad Soyad",
+        "email": "E-posta",
+        "phone": "Telefon",
+        "phonePlaceholder": "+90 5xx xxx xx xx",
+        "contactMethod": "Size nasıl ulaşalım?",
+        "contactTime": "Size uygun zaman",
+        "notes": "Eklemek istedikleriniz",
+        "notesPlaceholder": "Hedeflediğiniz üniversiteler, sorularınız ya da bilmemizi istediğiniz her şey."
+      },
+      "options": {
+        "level": {
+          "bachelor": "Bachelor (Lisans)",
+          "master": "Master (Yüksek Lisans)",
+          "dual": "Dual Studium",
+          "prep": "Studienkolleg / Dil Hazırlık",
+          "unsure": "Henüz emin değilim"
+        },
+        "intake": {
+          "summer": "Yaz dönemi {year} (Nisan)",
+          "winter": "Kış dönemi {year}/{nextShort} (Ekim)",
+          "undecided": "Henüz belli değil"
+        },
+        "education": {
+          "highschool": "Lise öğrencisiyim",
+          "highschoolFinal": "Lise son sınıftayım",
+          "highschoolGrad": "Lise mezunuyum",
+          "university": "Üniversite öğrencisiyim",
+          "universityGrad": "Üniversite mezunuyum",
+          "masterGrad": "Yüksek lisans mezunuyum"
+        },
+        "german": {
+          "none": "Hiç yok",
+          "basic": "Başlangıç (A1–A2)",
+          "intermediate": "Orta (B1–B2)",
+          "advanced": "İleri (C1 ve üzeri)",
+          "certified": "Sertifikam var (TestDaF, DSH, Goethe…)"
+        },
+        "english": {
+          "basic": "Başlangıç",
+          "intermediate": "Orta (B1–B2)",
+          "advanced": "İleri (C1 ve üzeri)",
+          "certified": "Sertifikam var (IELTS, TOEFL…)"
+        },
+        "funding": {
+          "family": "Bloke hesabı ve yaşam masraflarını karşılayabilirim",
+          "partial": "Kısmen karşılayabilirim, burs ve iş seçeneklerini araştırıyorum",
+          "unsure": "Henüz bilmiyorum"
+        },
+        "contactMethod": {
+          "whatsapp": "WhatsApp",
+          "phone": "Telefon",
+          "email": "E-posta"
+        },
+        "contactTime": {
+          "morning": "Hafta içi 09:00–12:00",
+          "afternoon": "Hafta içi 12:00–18:30",
+          "any": "Fark etmez"
+        }
+      },
+      "errors": {
+        "level": "Lütfen bir program türü seçin.",
+        "intake": "Lütfen bir dönem seçin.",
+        "education": "Lütfen eğitim durumunuzu seçin.",
+        "german": "Lütfen Almanca seviyenizi seçin.",
+        "english": "Lütfen İngilizce seviyenizi seçin.",
+        "name": "Lütfen adınızı ve soyadınızı yazın.",
+        "email": "Geçerli bir e-posta adresi girin.",
+        "phone": "Size ulaşabilmemiz için geçerli bir telefon numarası yazın.",
+        "consent": "Devam etmek için onay kutusunu işaretleyin."
+      },
+      "consentPrefix": "Kişisel verilerimin ",
+      "consentLinkText": "Gizlilik Politikası",
+      "consentSuffix": " kapsamında, bana dönüş yapılması amacıyla işlenmesini kabul ediyorum.",
+      "errorNote": "Talebiniz gönderilemedi. Lütfen tekrar deneyin ya da doğrudan WhatsApp üzerinden yazın.",
+      "success": {
+        "title": "Teşekkürler, talebiniz bize ulaştı",
+        "text": "Danışmanımız bilgilerinizi inceleyip seçtiğiniz kanal üzerinden sizinle iletişime geçecek.",
+        "whatsapp": "Beklemek istemiyorsanız WhatsApp'tan yazın"
+      }
     }
   },
   "blog": {
@@ -3348,7 +3484,7 @@
           "Bu modelin en yaygın uygulayıcısı DHBW (Duale Hochschule Baden-Württemberg) gibi kurumlardır; öğrenciler önce bir şirketle sözleşme imzalar, ardından o şirketin sponsorluğunda okula kayıt olur. Diğer bazı üniversite ve Hochschule'ler de mühendislik, işletme ve bilgi teknolojileri alanlarında benzer dual programlar sunar.",
           "Dual Studium'un en büyük avantajı, öğrencinin okul boyunca düzenli bir maaş alması ve mezuniyetten önce somut iş deneyimi kazanmasıdır; genellikle okul ücreti de bulunmaz. Mezuniyet sonrası aynı şirkette işe başlama oranı oldukça yüksektir.",
           "Dezavantajı ise programın yoğun ve değişken bir takvime sahip olması, ve genellikle önce bir şirketle anlaşma sağlamanız gerektiğidir; bu da başvuru sürecini klasik bir üniversite başvurusundan daha uzun ve rekabetçi hale getirebilir.",
-          "Çalışarak okumak, düzenli gelir elde etmek ve mezuniyetten hemen sonra iş garantisine yakın bir başlangıç istiyorsanız, Dual Studium ciddi şekilde değerlendirmeniz gereken bir seçenek. Studiva olarak, profilinize uygun şirket ve program eşleştirmesinde de destek sağlıyoruz."
+          "Çalışarak okumak, düzenli gelir elde etmek ve mezuniyetten sonra iş hayatına güçlü bir başlangıç yapmak istiyorsanız, Dual Studium ciddi şekilde değerlendirmeniz gereken bir seçenek. Studiva olarak, profilinize uygun şirket ve program eşleştirmesinde de destek sağlıyoruz."
         ]
       },
       {
@@ -3432,8 +3568,8 @@
     "subtitle": "Başvuru sürecinde en çok karşılaştığımız sorular ve net yanıtları.",
     "items": [
       {
-        "question": "\"%100 Kabul Garantisi\" tam olarak ne anlama geliyor?",
-        "answer": "Profil değerlendirmesinden üniversite seçimine, başvuru takibinden vize desteğine kadar önerdiğimiz süreci eksiksiz tamamlayan ve başvuru koşullarını (dil belgesi, APS, akademik denklik gibi) karşılayan öğrencilerimize, en az bir üniversiteden kabul alana kadar ücretsiz danışmanlık desteği sağlıyoruz. Garanti, sürecin birlikte ve eksiksiz yürütülmesi şartına bağlıdır."
+        "question": "Ücretsiz ön görüşmede neler konuşuyoruz?",
+        "answer": "Ön görüşme formunu doldurduğunuzda danışmanımız, seçtiğiniz kanal üzerinden sizinle iletişime geçerek yaklaşık 15 dakikalık ücretsiz bir görüşme planlar. Görüşmede hedeflediğiniz program seviyesini, akademik geçmişinizi, dil seviyenizi, bütçenizi ve zaman planınızı konuşuruz; ardından size uygun yol haritasını ve paket ücretini yazılı olarak paylaşırız. Görüşme sizi hiçbir şekilde bağlamaz."
       },
       {
         "question": "Danışmanlığınızın ücreti nedir?",
@@ -3472,7 +3608,7 @@
     "sections": [
       {
         "heading": "Hangi Verileri Topluyoruz",
-        "body": "İletişim formumuzu doldurduğunuzda ad-soyad, e-posta adresi, telefon numarası ve mesajınızdaki bilgileri; WhatsApp üzerinden yazdığınızda ise paylaştığınız iletişim ve mesaj içeriğini topluyoruz."
+        "body": "Ön görüşme ve iletişim formlarımızı doldurduğunuzda ad-soyad, e-posta adresi, telefon numarası, eğitim ve dil durumunuz gibi paylaştığınız bilgileri; WhatsApp üzerinden yazdığınızda ise paylaştığınız iletişim ve mesaj içeriğini topluyoruz."
       },
       {
         "heading": "Verilerinizi Nasıl Kullanıyoruz",
